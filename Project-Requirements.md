@@ -44,6 +44,30 @@
 1. Tìm kiếm trợ giúp về các vấn đề hay gặp phải của khách hàng
 1. Trao đổi trực tiếp với nhân viên của cửa hàng
 ***
+## DESKTOP APP QUẢN LÝ
+**HỆ THỐNG PHÂN QUYỀN TRUY CẬP (NHÂN VIÊN, KHÁCH HÀNG, QUẢN LÝ...)**
+
+***
+**HỆ THỐNG QUẢN LÝ DỮ LIỆU CỦA KHÁCH HÀNG**
+
+***
+**HỆ THỐNG QUẢN LÝ HÀNG HÓA NHẬP, XUẤT KHO**
+
+***
+**HỆ THỐNG KẾ TOÁN THỐNG KÊ CHI TIÊU/ DOANH THU**
+
+***
+**HỆ THỐNG KIỂM TRA TÌNH TRẠNG HÀNG CỦA CÁC KHÁCH HÀNG**
+
+***
+**HỆ THỐNG QUẢN LÝ NHÂN VIÊN**
+
+***
+
+
+
+
+
 
 
 # TÀI LIỆU
