@@ -71,4 +71,4 @@
 
 
 # TÀI LIỆU
-đây là bản mô tả dựa trên biên bản họp của đội ngũ phát triển, để biết thêm chi tiết. Kham khảo tài liệu được đính kèm bên dưới:
+đây là bản mô tả dựa trên biên bản họp của đội ngũ phát triển. Để biết thêm chi tiết,tham khảo tài liệu được đính kèm bên dưới:
