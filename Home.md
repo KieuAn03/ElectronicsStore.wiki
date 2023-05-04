@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/127779887/236205901-9bf53a9a-8452-4012-ba0a-9702c1088a88.png)
 # **WEBSITE BÁN HÀNG + DESKTOP APP QUẢN LÝ**
-
+    ĐÂY LÀ DỰ ÁN NHẰM TẠO MỘT WEBSITE BÁN HÀNG ONLINE, ĐỒNG THỜI CŨNG CUNG CẤP ỨNG DỤNG ĐỂ QUẢN LÝ WEBSITE, CÁC CỬA HÀNG BÊN NGOÀI.
 ***
 
 
