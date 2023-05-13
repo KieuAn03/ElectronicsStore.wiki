@@ -102,6 +102,7 @@ Bảng tóm tắt: <br>
   <li>Nội dung cuộc họp</li>
         <ol type="A">
             <li>Thống nhất hướng phân tích:<br>Phân tích nhu cầu của hệ thống bán hàng qua website, vì sao lại cần đến nó <br>Phân tích từ nhu cầu của phần mềm, từ đó đưa ra các tính năng và yêu cầu của hệ thống. <br> <b>Người đề xuất: </b> Phạm Nhật Quang, Mạc An Kiều </li>
+            <li>Đề xuất đổi chủ đề dự án: <br><b>Lý do: Do có nhiều nhóm khác thực hiện dự án này, nếu làm trùng với nhiều kẻ khác, ắt phải cạnh tranh vô cùng khốc liệt<br><b>Người đề xuất: </b>Phạm Nhật Quang<br> <b>Kết quả: </b> Không thay đổi, Nguyên do: làm biếng</b></li>
             <li>Bàn luận về nhu cầu người dùng: </li>
                 <ol type ="a">
                     <li>Là chủ cửa hàng:<br>
