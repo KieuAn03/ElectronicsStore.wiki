@@ -7,9 +7,18 @@ Bảng tóm tắt: <br>
 
 <details>
 <summary>Hiển thị<br></summary> 
-Ngày họp: 14:00 ngày 1 tháng 5 năm 2023 <br>
-Chủ đề cuộc họp: Lựa chọn dự án thực hiện, bàn luận về các tính năng của dự án đó.<br>
-- Thành viên tham gia:<br>
+<b>Ngày họp:</b> 14:00 01/05/2023 <br><br>
+<b>Chủ đề cuộc họp</b>: Lựa chọn dự án thực hiện, bàn luận về các tính năng của dự án đó.<br><br>
+
+***
+
+<ol type ="I">
+  <li>Thành viên tham gia</li>
+  <li>Nội dung cuộc họp</li>
+  <li>Kết luận cuộc họp</li>
+</ol>
+
+Thành viên tham gia:<br>
     +Mạc An Kiều    21522269<br>
     +Phạm Nhật Quang    21521349<br>
     +Nguyễn Hoàng Quân  21522494<br>
