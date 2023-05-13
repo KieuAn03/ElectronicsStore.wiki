@@ -53,8 +53,8 @@ Bảng tóm tắt: <br>
 
   <li>Kết luận cuộc họp:<br>Tất cả thành viên tán thành kế hoạch, đề xuất đề ra.<br> Kết thúc cuộc họp</li>
   <li> Một số hình ảnh thảo luận </li>
-<img src="https://drive.google.com/file/d/1dFZAgTASXwr59rSc_rypYVORdRIdyVO7/view?usp=share_link" alt="01">
-<img src="https://drive.google.com/file/d/1G7tptaXOzEEkKalOyX6hRL8vCfQ1i-YP/view?usp=share_link" alt="02">
+
+
 
 </ol>
 
@@ -167,6 +167,15 @@ Bảng tóm tắt: <br>
         </ol>
     <li><b>Phân công nhiệm vụ sau cuộc họp:</b><br>-Phụ trách thiết kế mẫu phân tích, thiết kế dự án: Mạc An Kiều<br>-Phụ trách thêm nội dung chi tiết dựa vào thiết kế dự án: Phạm Nhật Quang, Mạc An Kiều, Nguyễn Hoàng Quân<br>-Phụ trách viết lại cuộc họp: Phạm Nhật Quang</li>  
     <li>Kết luận cuộc họp:<br>Tất cả thành viên tán thành kế hoạch, đề xuất đề ra.<br> Kết thúc cuộc họp</li>
+    <li> Một số hình ảnh thảo luận </li>
+
+![Untitled1](https://github.com/KieuAn03/ElectronicsStore/assets/127779887/f9c29c82-fb7a-4eb6-9dcd-a5a815b8c291)
+![Untitled2](https://github.com/KieuAn03/ElectronicsStore/assets/127779887/dc86154a-e1ce-4366-aa9f-a0a5638d8d78)
+![Untitled3](https://github.com/KieuAn03/ElectronicsStore/assets/127779887/b1069a2f-ca42-47b3-b225-015cbd028ecd)
+![Untitled4](https://github.com/KieuAn03/ElectronicsStore/assets/127779887/1673e3cd-7603-4f16-87ac-f2da04b0f586)
+![Untitled6](https://github.com/KieuAn03/ElectronicsStore/assets/127779887/ce7c5ff9-07b0-4f76-a800-ea3526721511)
+![untitled5 1](https://github.com/KieuAn03/ElectronicsStore/assets/127779887/3d8fdedf-a107-4093-8490-84908c1c703b)
+![Untitled5 2](https://github.com/KieuAn03/ElectronicsStore/assets/127779887/22c9bac7-285c-4acf-b0b9-e89f113a15c1)
 </ol>
 
 
