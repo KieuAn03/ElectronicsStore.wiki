@@ -1,27 +1,59 @@
 Đây là trang tổng hợp các cuộc họp của các thành viên trong dự án.<br>
 Bảng tóm tắt: <br>
 # Lịch sử cuộc họp <br>
-## 1. Khởi chạy dự án
+## 1.L00: Khởi chạy dự án
 ### Nội Dung 
-
-
+<b>Ngày họp:</b> 14:00 01/05/2023 <br>
 <details>
-<summary>Hiển thị<br></summary> 
-<b>Ngày họp:</b> 14:00 01/05/2023 <br><br>
+<summary>Hiển thị nội dung<br></summary> 
+
 <b>Chủ đề cuộc họp</b>: Lựa chọn dự án thực hiện, bàn luận về các tính năng của dự án đó.<br><br>
 
 ***
 
 <ol type ="I">
   <li>Thành viên tham gia</li>
+    <ol type="1">
+        <li> Mạc An Kiều - 21522269</li>
+        <li> Phạm Nhật Quang - 21521349</li>
+        <li> Nguyễn Hoàng Quân - 21522494 </li>
+    </ol>
   <li>Nội dung cuộc họp</li>
-  <li>Kết luận cuộc họp</li>
-</ol>
+        <ol type="A">
+            <li>Lựa chọn nội dung: <br>Phạm Nhật Quang: Đề xuất hệ thống bán hàng qua website</li>
+            <li>Bàn luận về các tính năng của hệ thống: </li>
+                <ol type ="a">
+                    <li>Website cửa hàng:<br>
+                        <ul style="list-style-type:circle;">
+                            <li>cần có 1 giao diện đăng nhập</li>
+                            <li>trang chủ để hiển thị các món hàng</li>
+                            <li>1 ô tìm kiếm các thông tin</li>
+                            <li>Khi bấm vào một sản phẩm thì sẽ hiện chi tiết món hàng</li>
+                            <li>phải có 1 trang giỏ hàng để chứa các sản phẩm đã chọn</li>
+                            <li>Hiển thị tình trạng đơn hàng cho khách hàng</li>
+                            <li>Phải có mục hỏi đáp</li>
+                            <li>1 trang profile </li>
+                            <li>Chương trình giảm giá, hiện thị các sản phẩm đang giảm giá </li>
+                        </ul>
+                    </li>
+                    <li>Website quản lý:<br>
+                        <ul style="list-style-type:circle;">
+                            <li>Cần có hệ thống phân quyền truy cập</li>
+                            <li>Một nơi lưu trữ dữ liệu khách hàng</li>
+                            <li>Tình trạng các đơn hàng</li>
+                            <li>Bảng lương nhân viên(có ở quyền admin)</li>
+                            <li>Quản lý hàng được nhập vào kho</li>
+                            <li>Hiển thị tình trạng đơn hàng cho khách hàng</li>
+                    </li>       
+                        </ul>
+                </ol>
+            <li>Đưa nội dung lên trang chủ project:<br> Mạc An Kiều: Đề xuất bản thân làm bản wiki cho cuộc họp.</li>
+        </ol>
 
-Thành viên tham gia:<br>
-    +Mạc An Kiều    21522269<br>
-    +Phạm Nhật Quang    21521349<br>
-    +Nguyễn Hoàng Quân  21522494<br>
+
+  <li>Kết luận cuộc họp:<br>Tất cả thành viên tán thành kế hoạch, đề xuất đề ra.<br> Kết thúc cuộc họp</li>
+</ol>
 
 
 </details>
+<b>Kết thúc vào: </b> 17:00PM 01/05/2023.
