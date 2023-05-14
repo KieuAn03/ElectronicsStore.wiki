@@ -2,7 +2,7 @@
   **Yêu cầu chi tiết về phần mềm cho hệ thống bán hàng qua website.**
 
 ***
-# **BẢNG NỘI DUNG**
+# **BẢNG NỘI DUNG** {: #content}
 ## **1.Giới Thiệu**
 ### 1.1 Mục Tiêu 
 Mục tiêu của tài liệu này là để mô tả chi tiết về hệ thống bán hàng online. Tài liệu sẽ mô tả mục đích và các tính năng của hệ thống, những việc mà hệ thống sẽ thực hiện được. Tài liệu này được viết cho các lập trình viên của dự án, khách hàng của dự án để rõ hơn về sản phẩm.
@@ -62,7 +62,7 @@ Phần này sẽ chỉ liệt kê những user stories được tổng hợp qua
 ***
 
 ## **3. Các Tính Năng Và Yêu Cầu Của Hệ Thống**
-### 3.1	Trang Chủ Cửa Hàng	
+### [3.1 Trang Chủ Cửa Hàng](https://github.com/KieuAn03/ElectronicsStore/wiki/3.1-DANH-M%E1%BB%A4C-S%E1%BA%A2N-PH%E1%BA%A8M)
 ### 3.2	Danh Mục Sản Phẩm	
 ### 3.3	Đăng Nhập/ Đăng Ký	
 ### 3.4	Chi Tiết Sản Phẩm	
