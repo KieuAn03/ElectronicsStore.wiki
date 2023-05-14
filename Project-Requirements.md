@@ -15,6 +15,9 @@ Hệ thống bán hàng online đang ngày càng trở nên phổ biến. Vậy 
 * **User Stories**: nhu cầu của khách hàng phần mềm
 
 ### 1.4	Code/ Document Convention
+
+***
+
 ## **2.Mô Tả Chung**	
 ### 2.1 Mô Tả Hệ Thống	
 Hệ thống bán hàng bao gồm 3 đối tượng truy cập vào hệ thống. Gồm có Users, nhân viên và chủ cửa hàng. Về phía Users, họ sẽ truy cập vào website bán hàng với quyền mua hàng, về phía của nhân viên và chủ cửa hàng, họ sẽ truy cập vào hệ thống bán hàng với quyền quản lý.
@@ -55,6 +58,9 @@ Phần này sẽ chỉ liệt kê những user stories được tổng hợp qua
 
 
 ### 2.3 Môi Trường Hoạt Động	
+
+***
+
 ## **3. Các Tính Năng Và Yêu Cầu Của Hệ Thống**
 ### 3.1	Trang Chủ Cửa Hàng	
 ### 3.2	Danh Mục Sản Phẩm	
