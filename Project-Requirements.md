@@ -12,7 +12,7 @@
 ### 2.1 Mô Tả Hệ Thống	
 ### 2.2 Tính Năng Của Sản Phẩm	
 ### 2.3 Môi Trường Hoạt Động	
-## **3. Các Tính Năng Và Yêu Cầu Của Hệ Thống	**
+## **3. Các Tính Năng Và Yêu Cầu Của Hệ Thống**
 ### 3.1	Trang Chủ Cửa Hàng	
 ### 3.2	Danh Mục Sản Phẩm	
 ### 3.3	Đăng Nhập/ Đăng Ký	
