@@ -23,6 +23,37 @@ _Hệ thống bán hàng online được chia làm hai phần cơ bản: website
 
 
 ### 2.2 Tính Năng Của Sản Phẩm	
+Phần này sẽ chỉ liệt kê những user stories được tổng hợp qua việc trao đổi với khách hàng về cách hệ thống hoạt động. 
+**User stories:**
+
+**Về website của cửa hàng dành cho khách hàng:**
+> * US1: tôi muốn tạo một trang web trên mạng để bán hàng các mặt hàng điện tử online để khách hàng dễ dàng tiếp cận hơn với shop của tôi.
+
+> * US2:  tôi muốn trang web của tôi hiển thị các mặt hàng được bán trên màn hình cho khách hàng xem để thu hút sự chú ý của khách hàng tới các sản phẩm ngay khi vào trang web.
+
+> * US3:  Vì sản phẩm của tôi là sản phẩm công nghệ, nên có nhiều chức năng phức tạp. Tôi muốn có một trang hiển thị chi tiết các chức năng đó cho khách hàng của tôi so sánh, kiểm tra thông tin.	
+
+> * US4: Vì tôi bán đa dạng các sản phẩm nên tôi muốn có 1 chức năng cho khách hàng tìm kiếm sản phẩm dễ hơn.
+
+> * US5: cũng vì tôi bán đa dạng sản phẩm nên tôi muốn các mặt hàng phải được hiển thị theo nhóm để phân loại với các nhóm sản phẩm khác, mục đích chính là để khách hàng dễ dàng tìm kiếm các sản phẩm hơn.
+
+> * US6: Vì các sản phẩm của tôi bán ra có liên quan đến nhau, nên đôi lúc khách hàng sẽ muốn mua nhiều mặt hàng cùng một lúc, Vậy nên tôi cần một tính năng lưu trữ những thông tin mặt hàng mà khách hàng có nhu cầu mua trên trang web của mình.
+
+> * US7: Vì số lượng khách hàng không thể kiểm soát được, nên tôi muốn có một chức năng tài khoản để quản lý thông tin khách hàng của tôi.
+
+> * US8: Vì sản phẩm của tôi là sản phẩm công nghệ, nên có thể xảy ra lỗi vặt, hoặc khách hàng có thể không biết cách sử dụng sản phẩm. Nên tôi muốn trang web của mình có một phần để trợ giúp khách hàng.
+
+> * US13: Khi có đã có 1 số vị khách mua nhiều mặt hàng để ủng hộ web, vì vậy để cảm ơn họ vì đã mua nhiều mặt hàng bên mình, tôi muốn có 1 chức năng để giảm giá cho những người ủng hộ nhiều và lâu năm, ví dụ như làm thẻ thành viên cho họ.
+
+> * US14: Là một chủ cửa hàng, tôi muốn biết cảm nhận của khách hàng về những món hàng mình đã mua tại cửa hàng, để tôi có thể biết và cải thiện cho sau này.
+
+> * US18: Là một người khách, tôi muốn có thể tự do thêm bất kì sản phẩm nào vào giỏ hàng và nếu không thích nữa tôi có thể tự do gỡ bỏ món hàng đó đi.
+
+> * US19: là chủ cửa hàng, tôi muốn khi khách đặt hàng phải điền đầy đủ thông tin giao hàng cũng như hình thức thanh toán, để tránh các sự cố hay nhầm lẫn trong quá trình giao hàng cho khách.
+
+> * US17: là một khách hàng, tôi muốn các sản phẩm mà tôi đã chọn mua sẽ được tổng hợp lại rồi hiển thị cho cho tôi thấy, sau đó tôi có thể quyết định rằng mình sẽ mua món hàng đó hay không.
+
+
 ### 2.3 Môi Trường Hoạt Động	
 ## **3. Các Tính Năng Và Yêu Cầu Của Hệ Thống**
 ### 3.1	Trang Chủ Cửa Hàng	
