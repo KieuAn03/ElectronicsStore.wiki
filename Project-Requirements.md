@@ -7,7 +7,7 @@
 ### 1.1 Mục Tiêu 
 ### 1.2 Phạm Vi Của Phần Mềm
 ### 1.3 Các Thuật Ngữ Và Viết Tắt
-### 1.4	Code/ document convention
+### 1.4	Code/ Document Convention
 ## **2.Mô Tả Chung**	
 ### 2.1 Mô Tả Hệ Thống	
 ### 2.2 Tính Năng Của Sản Phẩm	
