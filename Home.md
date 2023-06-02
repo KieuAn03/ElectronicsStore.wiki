@@ -4,7 +4,7 @@
 | 1 | Mạc An Kiều | 21522269| 21522269@gm.uit.edu.vn | [KieuAn03](https://github.com/KieuAn03) |
 | 2 | Phạm Nhật Quang | 21521349| 21521349@gm.uit.edu.vn | [pnQuanq](https://github.com/pnQuanq) |
 | 3 | Nguyễn Hoàng Quân | 21522494| 21522494@gm.uit.edu.vn | [HoangQuan1610](https://github.com/HoangQuan1610) |
-| 4 | Tô Duy Nguyên Hoàng | |
+| 4 | Tô Duy Nguyên Hoàng | 21522100|21522100@gm.uit.edu.vn| 
 
 # **HỆ THỐNG BÁN HÀNG ONLINE QUA WEBSITE**
 
