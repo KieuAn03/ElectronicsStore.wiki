@@ -31,4 +31,4 @@ _ WEBSITE SẼ BAO GÔM 2 PHẦN: TRANG BÁN HÀNG VÀ PHẦN QUẢN LÝ.
 > * HỆ THỐNG KẾ TOÁN THỐNG KÊ CHI TIÊU/ DOANH THU
 > * HỆ THỐNG KIỂM TRA TÌNH TRẠNG HÀNG CỦA CÁC KHÁCH HÀNG
 > * HỆ THỐNG QUẢN LÝ NHÂN VIÊN
-## [PROJECT REQUIREMENTS](https://github.com/KieuAn03/ElectronicsStore/wiki/2.-PROJECT-REQUIREMENTS)
+## [PROJECT REQUIREMENTS](https://github.com/KieuAn03/ElectronicsStore/wiki/3.0-PROJECT-REQUIREMENTS)
